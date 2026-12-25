@@ -1,37 +1,35 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="light.svg">
-  <img alt="Darshan Harish Bhandary" src="dark.svg" width="100%">
+  <source media="(max-width: 1011px)" srcset="assets/hero-compact.svg">
+  <img alt="Darshan Bhandary, Procurement Analyst in Bengaluru. Every rupee checked. 16+ RA bills verified every month, 1 in 5 has an error, largest saving on a single bill ₹15 lakh, 100+ vendors managed." src="assets/hero.svg" width="100%">
 </picture>
 
 <p align="center">
-  <a href="https://github.com/zyronofc">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/zyronofc">LinkedIn</a> ·
-  <a href="mailto:zyronbiz@gmail.com">Email</a>
+  <a href="https://zyronofc.pages.dev"><img alt="Portfolio website" src="assets/btn-portfolio.svg" height="42"></a>
+  <a href="https://www.linkedin.com/in/zyronofc"><img alt="LinkedIn" src="assets/btn-linkedin.svg" height="42"></a>
+  <a href="mailto:zyronbiz@gmail.com"><img alt="Email" src="assets/btn-email.svg" height="42"></a>
 </p>
 
-**Procurement Analyst in Bengaluru.** I verify RA bills, manage vendors and build project budgets for PWD and Minor Irrigation infrastructure projects. I'm also finishing an MBA in Analytics and Data Science (2026).
+I check contractors' RA bills against drawings and the BOQ before they are paid, across **5 PWD and Minor Irrigation projects worth about ₹100 Cr**. Corrections usually save **₹2 to 15 lakh per bill**. I also raise POs, negotiate rates and build project budgets, and I hold an MBA in Analytics and Data Science.
 
-- Verify **16+ RA bills a month** across 5 projects worth about **₹100 Cr**
-- Catch errors in about **1 in 5 bills**, saving **₹2 to 15 lakh per bill**
-- Work with **100+ vendors** on POs, rate negotiation and follow-ups
-- Use **Excel, Power BI, Python and AI tools** (Claude, ChatGPT, Gemini) to speed up checks and report to management
+**Open to procurement, vendor management and cost analyst roles in Bengaluru.**
 
-## Projects
+## Tools I built from the job
 
-| Project | What it does |
-|---|---|
-| [RA Bill Verification Tool](https://github.com/zyronofc/ra-bill-verification) | Checks contractor RA bills against the BOQ and measured quantities, flags errors and works out the admissible amount. Found ₹6.4 lakh on a sample bill. |
-| [Vendor Performance Scorecard](https://github.com/zyronofc/vendor-performance-scorecard) | Grades vendors A to D on delivery, quality, price and billing accuracy, with Excel and Power BI outputs. |
-| [Procurement Spend Analytics](https://github.com/zyronofc/procurement-spend-analytics) | Pareto/ABC vendor analysis, price variance against benchmark and budget vs actual across ₹59 Cr of spend. |
-| [Tender Bid Comparison](https://github.com/zyronofc/tender-bid-comparison) | Builds the comparative statement, ranks bidders L1, L2 and onward, and flags unbalanced bids. |
+<p align="center">
+  <a href="https://github.com/zyronofc/ra-bill-verification"><img alt="RA Bill Verification Tool: checks each bill line against the BOQ and measured quantities. Flags 5 of 15 lines and saves ₹6.4 lakh on a sample bill." src="assets/ra-bill.svg" width="410"></a>
+  <a href="https://github.com/zyronofc/vendor-performance-scorecard"><img alt="Vendor Performance Scorecard: grades 40 sample vendors A to D on delivery, quality, price and billing." src="assets/vendor.svg" width="410"></a>
+  <a href="https://github.com/zyronofc/procurement-spend-analytics"><img alt="Procurement Spend Analytics: ₹59 Cr of sample spend by category, rate and project budget." src="assets/spend.svg" width="410"></a>
+  <a href="https://github.com/zyronofc/tender-bid-comparison"><img alt="Tender Bid Comparison: ranks bidders against the engineer's estimate and flags the front-loaded lowest bid." src="assets/tender.svg" width="410"></a>
+</p>
 
 All project data is synthetic and for demonstration only.
 
-## Tools
+## What I work with
 
-Excel (pivots, formulas, macros) · Power BI · Python (pandas, matplotlib) · Jupyter · Streamlit · Tally
+**On the job:** RA bill verification, BOQ analysis, purchase orders, rate negotiation, budgeting, tender evaluation<br>
+**Data:** Excel, Power BI, Python (pandas, matplotlib), Jupyter, Streamlit<br>
+**Also:** Tally, and Claude, ChatGPT and Gemini for pulling measurements from drawings
 
 ## Off the clock
 
-I stream Free Fire as zyronofc on [YouTube](https://www.youtube.com/@zyronofc) and [Instagram](https://www.instagram.com/zyronofc/).
+I stream Free Fire as **zyronofc** on [YouTube](https://www.youtube.com/@zyronofc) and [Instagram](https://www.instagram.com/zyronofc/).
