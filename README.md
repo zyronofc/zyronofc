@@ -13,6 +13,15 @@ I check contractors' RA bills against drawings and the BOQ before they are paid,
 
 **Open to procurement, vendor management and cost analyst roles in Bengaluru.**
 
+## 100 Days, 100 Tools
+
+<p align="center">
+  <a href="https://github.com/zyronofc/100-days-100-tools"><picture>
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/zyronofc/100-days-100-tools/main/assets/progress-compact.svg">
+    <img alt="100 Days, 100 Tools challenge: a new tool every day for procurement, billing and site work. See progress and every tool so far." src="https://raw.githubusercontent.com/zyronofc/100-days-100-tools/main/assets/progress-wide.svg" width="830">
+  </picture></a>
+</p>
+
 ## Tools I built from the job
 
 <p align="center">
